@@ -14,3 +14,6 @@ Demo: https://axmxh.github.io/todo-app/
 - npm i
 - npm run server --> localhost:3000
 - ng s -o --> localhost:4200
+
+- needs Node.js 17 or newer (the npm scripts pass --openssl-legacy-provider so Angular 10 builds on current Node)
+- use `npm start` (or `npm run build`) instead of a global `ng`
