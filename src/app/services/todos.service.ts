@@ -50,6 +50,6 @@ export class TodosService {
     } else {
       errorMessage = `Error Code: ${error.status}\nMessage: ${error.message}`;
     }
-    return throwError(errorMessage);
+    return throwError(() => errorMessage);
   }
 }

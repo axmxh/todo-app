@@ -15,5 +15,6 @@ Demo: https://axmxh.github.io/todo-app/
 - npm run server --> localhost:3000
 - ng s -o --> localhost:4200
 
-- needs Node.js 17 or newer (the npm scripts pass --openssl-legacy-provider so Angular 10 builds on current Node)
+- needs Node.js 22.22 or newer (Angular 22)
+- `npm test` runs the unit tests with Vitest, `npm run deploy` publishes to GitHub Pages
 - use `npm start` (or `npm run build`) instead of a global `ng`
